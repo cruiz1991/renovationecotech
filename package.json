@@ -1,0 +1,26 @@
+{
+  "name": "renovationecotech",
+  "version": "1.0.0",
+  "description": "Renovation Ecotech website - React frontend with Flask backend",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm start",
+    "dev:backend": "cd backend && python app.py",
+    "build:frontend": "cd frontend && npm run build",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:frontend",
+    "setup": "npm run install:all",
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\""
+  },
+  "keywords": [
+    "react",
+    "flask",
+    "renovation",
+    "website",
+    "construction"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}

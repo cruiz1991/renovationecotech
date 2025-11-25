@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rénovation Écotech - Demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root { --primary-color: #2c5530; --secondary-color: #4a7c59; }
+        body { font-family: Arial, sans-serif; padding-top: 76px; }
+        .navbar { box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .hero-section { background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%); padding: 100px 0; }
+        .hero-title { font-size: 3.5rem; font-weight: bold; color: var(--primary-color); }
+        .service-card { border: none; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+        .service-card:hover { transform: translateY(-5px); }
+        .section-title { color: var(--primary-color); font-weight: bold; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><strong>RÉNOVATION ÉCOTECH</strong></a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="#home">Accueil</a>
+                <a class="nav-link" href="#services">Services</a>
+                <a class="nav-link" href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Rénovation Écotech</h1>
+                    <p class="lead">Des solutions de rénovation innovantes et écologiques pour votre habitat</p>
+                    <div class="mt-4">
+                        <a href="#services" class="btn btn-primary btn-lg me-3">Nos Services</a>
+                        <a href="#contact" class="btn btn-outline-primary btn-lg">Contactez-nous</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1549517045-bc93de075e53?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                         alt="Rénovation écologique" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Nos Services</h2>
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card service-card h-100 text-center">
+                        <div class="card-body">
+                            <div style="font-size: 3rem;">🏠</div>
+                            <h5>Rénovation Complète</h5>
+                            <p>Transformation avec matériaux écologiques</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card service-card h-100 text-center">
+                        <div class="card-body">
+                            <div style="font-size: 3rem;">❄️</div>
+                            <h5>Isolation Thermique</h5>
+                            <p>Réduction de consommation d'énergie</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card service-card h-100 text-center">
+                        <div class="card-body">
+                            <div style="font-size: 3rem;">☀️</div>
+                            <h5>Énergies Renouvelables</h5>
+                            <p>Panneaux solaires et systèmes durables</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="card service-card h-100 text-center">
+                        <div class="card-body">
+                            <div style="font-size: 3rem;">💰</div>
+                            <h5>Rénovation Économique</h5>
+                            <p>Solutions adaptées à votre budget</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Contactez-nous</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Nom complet" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="tel" class="form-control" placeholder="Téléphone">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="Message" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg">Envoyer le message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 text-center">
+        <p>&copy; 2024 Rénovation Écotech. Tous droits réservés.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
